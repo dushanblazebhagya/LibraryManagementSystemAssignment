@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { getBooks, deleteBook } from "../services/bookService";
 import React from "react";
+import { useNavigate } from "react-router-dom";
 import "../styles/BookList.css";
 import AddBookModal from "./AddBookModal";
 import EditBookModal from "./EditBookModal";
@@ -15,24 +16,22 @@ const DeleteConfirmationModal: React.FC<DeleteModalProps> = ({
   bookTitle,
   onConfirm,
   onCancel,
-}) => {
-  return (
-    <div className="modal-overlay">
-      <div className="modal-box">
-        <h3>Confirm Delete</h3>
-        <p>Are you really want to delete the book "{bookTitle}"?</p>
-        <div className="modal-buttons">
-          <button className="modal-btn accept-btn" onClick={onConfirm}>
-            Yes
-          </button>
-          <button className="modal-btn reject-btn" onClick={onCancel}>
-            No
-          </button>
-        </div>
+}) => (
+  <div className="modal-overlay">
+    <div className="modal-box">
+      <h3>Confirm Delete</h3>
+      <p>Are you really want to delete the book "{bookTitle}"?</p>
+      <div className="modal-buttons">
+        <button className="modal-btn accept-btn" onClick={onConfirm}>
+          Yes
+        </button>
+        <button className="modal-btn reject-btn" onClick={onCancel}>
+          No
+        </button>
       </div>
     </div>
-  );
-};
+  </div>
+);
 
 export default function BookList() {
   const [books, setBooks] = useState<any[]>([]);
@@ -41,10 +40,11 @@ export default function BookList() {
   const [addModalOpen, setAddModalOpen] = useState(false);
   const [editModalOpen, setEditModalOpen] = useState(false);
   const [selectedBookId, setSelectedBookId] = useState<number | null>(null);
-
   const [deleteModalOpen, setDeleteModalOpen] = useState(false);
   const [deleteBookId, setDeleteBookId] = useState<number | null>(null);
   const [deleteBookTitle, setDeleteBookTitle] = useState<string>("");
+
+  const navigate = useNavigate();
 
   useEffect(() => {
     loadBooks();
@@ -86,6 +86,12 @@ export default function BookList() {
     }
   };
 
+  const handleLogout = () => {
+    localStorage.removeItem("token");
+    localStorage.removeItem("username");
+    navigate("/login");
+  };
+
   const filteredBooks = books.filter(
     (b) =>
       b.title.toLowerCase().includes(search.toLowerCase()) ||
@@ -98,10 +104,13 @@ export default function BookList() {
     <div
       className={`container ${
         addModalOpen || editModalOpen || deleteModalOpen ? "blurred" : ""
-      }`}
-    >
-      <h2 className="title">Library Books Management System</h2>
-
+      }`}>
+      <div className="header-bar">
+        <h2 className="title">Library Books Management System</h2>
+        <button className="logout-btn" onClick={handleLogout}>
+          Logout
+        </button>
+      </div>
       <div className="top-bar">
         <input
           className="search-box"
@@ -110,11 +119,12 @@ export default function BookList() {
           value={search}
           onChange={(e) => setSearch(e.target.value)}
         />
-        <button className="add-btn" onClick={() => setAddModalOpen(true)}>
-          Add Books
-        </button>
+        <div className="button-group">
+          <button className="add-btn" onClick={() => setAddModalOpen(true)}>
+            Add Books
+          </button>
+        </div>
       </div>
-
       <div className="table-wrapper">
         <table className="book-table">
           <thead>
@@ -126,7 +136,6 @@ export default function BookList() {
               <th className="action-header">Actions</th>
             </tr>
           </thead>
-
           <tbody>
             {filteredBooks.map((book) => (
               <React.Fragment key={book.id}>
@@ -143,14 +152,12 @@ export default function BookList() {
                       >
                         Edit
                       </button>
-
                       <button
                         className="delete-btn"
                         onClick={() => confirmDelete(book.id, book.title)}
                       >
                         Delete
                       </button>
-
                       <button
                         className="dropdown-btn"
                         onClick={() => toggleDescription(book.id)}
@@ -161,9 +168,7 @@ export default function BookList() {
                       </button>
                     </div>
                   </td>
-
                   <td>{book.author}</td>
-
                   <td className="desktop-only">
                     <button
                       className="dropdown-btn"
@@ -174,7 +179,6 @@ export default function BookList() {
                         : "Show Description"}
                     </button>
                   </td>
-
                   <td className="availability-cell">
                     {book.isAvailable ? (
                       <span className="available">Available</span>
@@ -182,7 +186,6 @@ export default function BookList() {
                       <span className="not-available">Not Available</span>
                     )}
                   </td>
-
                   <td className="action-cell desktop-only-action">
                     <button
                       className="edit-btn"
@@ -193,7 +196,6 @@ export default function BookList() {
                     >
                       Edit
                     </button>
-
                     <button
                       className="delete-btn"
                       onClick={() => confirmDelete(book.id, book.title)}
@@ -202,7 +204,6 @@ export default function BookList() {
                     </button>
                   </td>
                 </tr>
-
                 {openDescription === book.id && (
                   <tr className="description-row mobile-description-row">
                     <td colSpan={4}>
