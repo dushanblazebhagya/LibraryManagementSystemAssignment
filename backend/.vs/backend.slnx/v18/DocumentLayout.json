@@ -3,28 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\Dushan\\Desktop\\LibraryManagementSystem\\backend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{5260C399-575B-4B7A-9546-F1A35873F6A5}|backend\\backend.csproj|c:\\users\\dushan\\desktop\\librarymanagementsystem\\backend\\backend\\models\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5260C399-575B-4B7A-9546-F1A35873F6A5}|backend\\backend.csproj|solutionrelative:backend\\models\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5260C399-575B-4B7A-9546-F1A35873F6A5}|backend\\backend.csproj|c:\\users\\dushan\\desktop\\librarymanagementsystem\\backend\\backend\\models\\bookscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5260C399-575B-4B7A-9546-F1A35873F6A5}|backend\\backend.csproj|solutionrelative:backend\\models\\bookscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5260C399-575B-4B7A-9546-F1A35873F6A5}|backend\\backend.csproj|c:\\users\\dushan\\desktop\\librarymanagementsystem\\backend\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5260C399-575B-4B7A-9546-F1A35873F6A5}|backend\\backend.csproj|solutionrelative:backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5260C399-575B-4B7A-9546-F1A35873F6A5}|backend\\backend.csproj|c:\\users\\dushan\\desktop\\librarymanagementsystem\\backend\\backend\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5260C399-575B-4B7A-9546-F1A35873F6A5}|backend\\backend.csproj|solutionrelative:backend\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5260C399-575B-4B7A-9546-F1A35873F6A5}|backend\\backend.csproj|c:\\users\\dushan\\desktop\\librarymanagementsystem\\backend\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{5260C399-575B-4B7A-9546-F1A35873F6A5}|backend\\backend.csproj|solutionrelative:backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|backend\\backend.csproj|c:\\users\\dushan\\desktop\\librarymanagementsystem\\backend\\backend\\models\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|backend\\backend.csproj|solutionrelative:backend\\models\\books.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Dushan\\Desktop\\LibraryManagementSystem\\backend\\backend\\Migrations\\20251206144309_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:backend\\Migrations\\20251206144309_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|backend\\backend.csproj|c:\\users\\dushan\\desktop\\librarymanagementsystem\\backend\\backend\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|backend\\backend.csproj|solutionrelative:backend\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|backend\\backend.csproj|c:\\users\\dushan\\desktop\\librarymanagementsystem\\backend\\backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|backend\\backend.csproj|solutionrelative:backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|backend\\backend.csproj|c:\\users\\dushan\\desktop\\librarymanagementsystem\\backend\\backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|backend\\backend.csproj|solutionrelative:backend\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|backend\\backend.csproj|c:\\users\\dushan\\desktop\\librarymanagementsystem\\backend\\backend\\models\\bookscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5CEE1AB-68C5-FCEC-EA61-653FFB609ED2}|backend\\backend.csproj|solutionrelative:backend\\models\\bookscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,7 +38,7 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "BooksController.cs",
               "DocumentMoniker": "C:\\Users\\Dushan\\Desktop\\LibraryManagementSystem\\backend\\backend\\Controllers\\BooksController.cs",
               "RelativeDocumentMoniker": "backend\\Controllers\\BooksController.cs",
@@ -46,12 +46,11 @@
               "RelativeToolTip": "backend\\Controllers\\BooksController.cs",
               "ViewState": "AgIAAD0AAAAAAAAAAAAUwFIAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-06T15:18:46.509Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-06T15:18:46.509Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "20251206144309_initial.cs",
               "DocumentMoniker": "C:\\Users\\Dushan\\Desktop\\LibraryManagementSystem\\backend\\backend\\Migrations\\20251206144309_initial.cs",
               "RelativeDocumentMoniker": "backend\\Migrations\\20251206144309_initial.cs",
@@ -59,12 +58,11 @@
               "RelativeToolTip": "backend\\Migrations\\20251206144309_initial.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-06T14:43:09.94Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-06T14:43:09.94Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Dushan\\Desktop\\LibraryManagementSystem\\backend\\backend\\Program.cs",
               "RelativeDocumentMoniker": "backend\\Program.cs",
@@ -72,8 +70,7 @@
               "RelativeToolTip": "backend\\Program.cs",
               "ViewState": "AgIAACQAAAAAAAAAAAAAADIAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-06T14:29:29.353Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-06T14:29:29.353Z"
             },
             {
               "$type": "Document",
@@ -85,12 +82,11 @@
               "RelativeToolTip": "backend\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-06T14:18:45.675Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-06T14:18:45.675Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "BooksContext.cs",
               "DocumentMoniker": "C:\\Users\\Dushan\\Desktop\\LibraryManagementSystem\\backend\\backend\\Models\\BooksContext.cs",
               "RelativeDocumentMoniker": "backend\\Models\\BooksContext.cs",
@@ -98,8 +94,7 @@
               "RelativeToolTip": "backend\\Models\\BooksContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-06T14:15:04.726Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-06T14:15:04.726Z"
             },
             {
               "$type": "Document",
@@ -109,7 +104,7 @@
               "RelativeDocumentMoniker": "backend\\Models\\Books.cs",
               "ToolTip": "C:\\Users\\Dushan\\Desktop\\LibraryManagementSystem\\backend\\backend\\Models\\Books.cs",
               "RelativeToolTip": "backend\\Models\\Books.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-12-06T14:01:56.077Z",
               "EditorCaption": ""

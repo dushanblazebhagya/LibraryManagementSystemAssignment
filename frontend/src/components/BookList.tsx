@@ -5,14 +5,46 @@ import "../styles/BookList.css";
 import AddBookModal from "./AddBookModal";
 import EditBookModal from "./EditBookModal";
 
+interface DeleteModalProps {
+  bookTitle: string;
+  onConfirm: () => void;
+  onCancel: () => void;
+}
+
+const DeleteConfirmationModal: React.FC<DeleteModalProps> = ({
+  bookTitle,
+  onConfirm,
+  onCancel,
+}) => {
+  return (
+    <div className="modal-overlay">
+      <div className="modal-box">
+        <h3>Confirm Delete</h3>
+        <p>Are you really want to delete the book "{bookTitle}"?</p>
+        <div className="modal-buttons">
+          <button className="modal-btn accept-btn" onClick={onConfirm}>
+            Yes
+          </button>
+          <button className="modal-btn reject-btn" onClick={onCancel}>
+            No
+          </button>
+        </div>
+      </div>
+    </div>
+  );
+};
+
 export default function BookList() {
   const [books, setBooks] = useState<any[]>([]);
   const [openDescription, setOpenDescription] = useState<number | null>(null);
   const [search, setSearch] = useState("");
   const [addModalOpen, setAddModalOpen] = useState(false);
-
   const [editModalOpen, setEditModalOpen] = useState(false);
   const [selectedBookId, setSelectedBookId] = useState<number | null>(null);
+
+  const [deleteModalOpen, setDeleteModalOpen] = useState(false);
+  const [deleteBookId, setDeleteBookId] = useState<number | null>(null);
+  const [deleteBookTitle, setDeleteBookTitle] = useState<string>("");
 
   useEffect(() => {
     loadBooks();
@@ -21,11 +53,6 @@ export default function BookList() {
   const loadBooks = async () => {
     const res = await getBooks();
     setBooks(res.data);
-  };
-
-  const handleDelete = async (id: number) => {
-    await deleteBook(id);
-    loadBooks();
   };
 
   const toggleDescription = (id: number) => {
@@ -43,6 +70,22 @@ export default function BookList() {
     loadBooks();
   };
 
+  const confirmDelete = (id: number, title: string) => {
+    setDeleteBookId(id);
+    setDeleteBookTitle(title);
+    setDeleteModalOpen(true);
+  };
+
+  const handleDelete = async () => {
+    if (deleteBookId !== null) {
+      await deleteBook(deleteBookId);
+      loadBooks();
+      setDeleteModalOpen(false);
+      setDeleteBookId(null);
+      setDeleteBookTitle("");
+    }
+  };
+
   const filteredBooks = books.filter(
     (b) =>
       b.title.toLowerCase().includes(search.toLowerCase()) ||
@@ -52,7 +95,11 @@ export default function BookList() {
   const selectedBook = books.find((b) => b.id === selectedBookId);
 
   return (
-    <div className={`container ${(addModalOpen || editModalOpen) ? "blurred" : ""}`}>
+    <div
+      className={`container ${
+        addModalOpen || editModalOpen || deleteModalOpen ? "blurred" : ""
+      }`}
+    >
       <h2 className="title">Library Books Management System</h2>
 
       <div className="top-bar">
@@ -99,7 +146,7 @@ export default function BookList() {
 
                       <button
                         className="delete-btn"
-                        onClick={() => handleDelete(book.id)}
+                        onClick={() => confirmDelete(book.id, book.title)}
                       >
                         Delete
                       </button>
@@ -149,7 +196,7 @@ export default function BookList() {
 
                     <button
                       className="delete-btn"
-                      onClick={() => handleDelete(book.id)}
+                      onClick={() => confirmDelete(book.id, book.title)}
                     >
                       Delete
                     </button>
@@ -183,6 +230,14 @@ export default function BookList() {
           bookData={selectedBook}
           onClose={() => setEditModalOpen(false)}
           onBookUpdated={handleBookUpdated}
+        />
+      )}
+
+      {deleteModalOpen && (
+        <DeleteConfirmationModal
+          bookTitle={deleteBookTitle}
+          onConfirm={handleDelete}
+          onCancel={() => setDeleteModalOpen(false)}
         />
       )}
     </div>

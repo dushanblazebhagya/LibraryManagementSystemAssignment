@@ -20,13 +20,10 @@ export default function AddBookModal({ onClose, onBookAdded }: AddBookModalProps
     try {
       console.log("Submitting book:", book);
 
-      // Add book to DB
       await addBook(book);
 
-      // Refresh book list
       onBookAdded();
 
-      // Close modal
       onClose();
     } catch (error) {
       console.error("Error adding book:", error);

@@ -2,9 +2,9 @@ import React, { useState, useEffect } from "react";
 import { updateBook } from "../services/bookService";
 
 interface EditBookModalProps {
-  bookData: any;           // book to edit
-  onClose: () => void;     // close modal
-  onBookUpdated: () => void; // refresh list
+  bookData: any;           
+  onClose: () => void;     
+  onBookUpdated: () => void; 
 }
 
 export default function EditBookModal({ bookData, onClose, onBookUpdated }: EditBookModalProps) {
@@ -16,7 +16,6 @@ export default function EditBookModal({ bookData, onClose, onBookUpdated }: Edit
     isAvailable: true
   });
 
-  // Load selected book into local state
   useEffect(() => {
     setBook({
       id: bookData.id,
@@ -71,7 +70,6 @@ export default function EditBookModal({ bookData, onClose, onBookUpdated }: Edit
             required
           ></textarea>
 
-          {/* 👇 SAME UI AS ADD MODAL */}
           <div className="availability-switch">
             <span>Availability Status:</span>
 
