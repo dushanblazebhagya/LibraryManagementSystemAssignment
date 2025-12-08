@@ -228,4 +228,13 @@ C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\obj\Debug\net10.
 C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\obj\Debug\net10.0\backend.pdb
 C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\obj\Debug\net10.0\backend.genruntimeconfig.cache
 C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\obj\Debug\net10.0\ref\backend.dll
+C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\obj\Debug\net10.0\backend.sourcelink.json
 C:\Users\Dushan\Desktop\LibraryManagementSystem\backend\backend\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt

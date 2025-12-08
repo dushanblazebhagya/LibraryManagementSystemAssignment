@@ -9,5 +9,6 @@ namespace backend.Models
         {
         }
         public DbSet<Books> Books { get; set; }
+        public DbSet<User> Users { get; set; }
     }
 }
